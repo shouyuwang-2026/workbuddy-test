@@ -1,0 +1,5 @@
+# WorkBuddy 操作过程中产生的调试截图（本地保留，不入库）
+*.png
+
+# WorkBuddy 项目数据目录
+.workbuddy/
